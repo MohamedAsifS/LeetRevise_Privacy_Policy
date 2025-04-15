@@ -38,49 +38,51 @@
 <body>
     <div class="container">
         <h1>Privacy Policy</h1>
-        <p><strong>Last updated:</strong> 28-03-2025</p>
+        <p><strong>Last updated:</strong> 15-04-2025</p>
 
         <h2>1. Introduction</h2>
         <p>LeetRevise is a Chrome extension designed to help users track their solved LeetCode problems and sync them with GitHub.</p>
 
         <h2>2. Data We Collect</h2>
-        <p>We do not collect personal data, except for GitHub authentication tokens, which are securely stored on our server. Other data is handled only on the frontend.</p>
-        
-        <h3>Stored Data:</h3>
+        <p>We collect minimal necessary data to provide core functionality. No personal information is stored.</p>
+
+        <h3>Collected Temporarily for Functionality (Not Stored):</h3>
         <ul>
-            <li><strong>GitHub OAuth Tokens:</strong> Stored securely on our server and protected using JWT (JSON Web Tokens) for authentication.</li>
+            <li><strong>LeetCode Session Cookies & CSRF Tokens:</strong> Used to fetch and display problem-solving data through our server. These are never stored or retained.</li>
         </ul>
 
-        <h3>Handled on Frontend (Not Stored on Server):</h3>
+        <h3>Stored Securely:</h3>
         <ul>
-            <li>LeetCode problem-solving data (fetched and processed locally).</li>
-            <li>User-selected repository details (stored locally in browser storage).</li>
+            <li><strong>GitHub OAuth Tokens:</strong> Stored securely on our server and protected using JWT (JSON Web Tokens) for authentication purposes only.</li>
         </ul>
 
         <h2>3. How We Use Your Data</h2>
-        <p>We use the GitHub OAuth token solely for authentication and syncing solved problems to your selected GitHub repository. No other data is transmitted to our server.</p>
+        <p>
+            The GitHub OAuth token is used solely for authentication and syncing solved problems to your chosen GitHub repository.
+            Session and CSRF cookies from LeetCode are required to fetch problem data and are processed through our server for display only.
+            This data is never saved, logged, or shared.
+        </p>
 
         <h2>4. Data Security</h2>
-        <p>We take security seriously:</p>
         <ul>
-            <li><strong>OAuth Tokens:</strong> Stored on our secure server and protected using JWT encryption.</li>
-            <li><strong>No Personal Data:</strong> We do not store any personally identifiable information.</li>
+            <li><strong>OAuth Tokens:</strong> Stored securely using encrypted methods.</li>
+            <li><strong>Session/CSRF Cookies:</strong> Used temporarily and discarded after use. We do not log or store them.</li>
+            <li><strong>No Personally Identifiable Information:</strong> We do not collect or store personal user details.</li>
         </ul>
 
         <h2>5. Permissions</h2>
-        <p>Our extension requires certain permissions to function:</p>
+        <p>Our extension requires the following permissions to function properly:</p>
         <ul>
-            <li><strong>Identity:</strong> Used to authenticate users via GitHub OAuth.</li>
-            <li><strong>Storage:</strong> Used to save user preferences locally.</li>
-            <li><strong>Cookies:</strong> Required to fetch LeetCode problem-solving history.</li>
-            <li><strong>Host Permissions:</strong> Needed to access LeetCode API for problem tracking.</li>
+            <li><strong>Identity:</strong> To authenticate users via GitHub OAuth.</li>
+            <li><strong>Cookies:</strong> To collect session and CSRF tokens from LeetCode for functionality.</li>
+            <li><strong>Host Permissions:</strong> To interact with the LeetCode platform.</li>
         </ul>
 
         <h2>6. Changes to This Policy</h2>
-        <p>We may update this Privacy Policy as necessary. Any changes will be reflected here.</p>
+        <p>We may update this Privacy Policy as necessary. Any changes will be reflected on this page with a revised date.</p>
 
         <h2>7. Contact Us</h2>
-        <p>If you have any questions about our Privacy Policy, please contact us at <a href="mailto:asifcodesaver@gmail.com">asifcodesaver@gmail.com</a></p>
+        <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:asifcodesaver@gmail.com">asifcodesaver@gmail.com</a></p>
     </div>
 </body>
 </html>
