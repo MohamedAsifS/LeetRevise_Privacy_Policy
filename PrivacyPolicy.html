@@ -1,88 +1,283 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Privacy Policy | LeetRevise</title>
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-            color: #333;
+      :root {
+        --bg: #ffffff;
+        --surface: #f8fafc;
+        --border: #e5e7eb;
+        --text: #111827;
+        --muted: #4b5563;
+        --dim: #6b7280;
+        --accent: #d97706;
+        --code-bg: #f3f4f6;
+        --link: #0969da;
+        --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #111113;
+          --surface: #18181b;
+          --border: #27272a;
+          --text: #f4f4f5;
+          --muted: #a1a1aa;
+          --dim: #71717a;
+          --accent: #ffa116;
+          --code-bg: #202024;
+          --link: #60a5fa;
         }
-        .container {
-            max-width: 800px;
-            margin: 20px auto;
-            background: white;
-            padding: 20px;
-            border-radius: 8px;
-            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
-        }
-        h1, h2 {
-            color: #2c3e50;
-        }
-        p {
-            line-height: 1.6;
-        }
-        a {
-            color: #3498db;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 40px 18px 64px;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 15px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      main {
+        max-width: 740px;
+        margin: 0 auto;
+      }
+
+      header {
+        padding-bottom: 18px;
+        margin-bottom: 24px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      h1 {
+        margin: 0 0 6px;
+        font-size: 26px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      .updated {
+        margin: 0;
+        font-family: var(--mono);
+        font-size: 12.5px;
+        color: var(--dim);
+      }
+
+      h2 {
+        margin: 28px 0 10px;
+        padding-top: 18px;
+        border-top: 1px solid var(--border);
+        font-size: 17px;
+        font-weight: 600;
+        color: var(--text);
+      }
+
+      main > h2:first-of-type {
+        margin-top: 0;
+        padding-top: 0;
+        border-top: none;
+      }
+
+      h3 {
+        margin: 16px 0 6px;
+        font-size: 13.5px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--accent);
+      }
+
+      p {
+        margin: 0 0 12px;
+        color: var(--muted);
+      }
+
+      ul {
+        margin: 0 0 12px;
+        padding-left: 20px;
+        color: var(--muted);
+      }
+
+      li {
+        margin-bottom: 8px;
+      }
+
+      strong {
+        color: var(--text);
+        font-weight: 600;
+      }
+
+      code {
+        font-family: var(--mono);
+        font-size: 13px;
+        padding: 1px 6px;
+        border-radius: 5px;
+        background: var(--code-bg);
+        color: var(--text);
+      }
+
+      a {
+        color: var(--link);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
     </style>
-</head>
-<body>
-    <div class="container">
-        <h1>Privacy Policy</h1>
-        <p><strong>Last updated:</strong> 15-04-2025</p>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>LeetRevise Privacy Policy</h1>
+        <p class="updated">Last updated: 17-12-2026 (v1.2.0)</p>
+      </header>
 
-        <h2>1. Introduction</h2>
-        <p>LeetRevise is a Chrome extension designed to help users track their solved LeetCode problems and sync them with GitHub.</p>
+      <h2>1. Introduction</h2>
+      <p>
+        LeetRevise is a Chrome extension designed to track your LeetCode problem-solving progress
+        and automatically commit your accepted LeetCode solutions and problem notes to your selected
+        GitHub repository.
+      </p>
 
-        <h2>2. Data We Collect</h2>
-        <p>We collect minimal necessary data to provide core functionality. No personal information is stored.</p>
+      <h2>2. Data We Collect and Process</h2>
+      <p>
+        LeetRevise collects only the minimum data required to authenticate your GitHub account,
+        read your LeetCode stats, commit accepted solutions, and display your sync history.
+      </p>
 
-        <h3>Collected Temporarily for Functionality (Not Stored):</h3>
-        <ul>
-            <li><strong>LeetCode Session Cookies & CSRF Tokens:</strong> Used to fetch and display problem-solving data through our server. These are never stored or retained.</li>
-        </ul>
+      <h3>Processed Temporarily (Never Stored in Our Database or Logs)</h3>
+      <ul>
+        <li>
+          <strong>LeetCode Session &amp; CSRF Cookies (<code>LEETCODE_SESSION</code>, <code>csrftoken</code>):</strong>
+          Used temporarily when fetching your LeetCode solved statistics or capturing an accepted
+          submission. Cookies are never saved in our PostgreSQL database or written to server logs.
+        </li>
+        <li>
+          <strong>Accepted Solution Code &amp; Problem Notes:</strong> Sent strictly when you submit
+          an Accepted solution on <code>leetcode.com</code> so the backend can commit the code file
+          and README to your selected GitHub repository via GitHub's Contents API. Source code is
+          not stored in our database or server logs.
+        </li>
+      </ul>
 
-        <h3>Stored Securely:</h3>
-        <ul>
-            <li><strong>GitHub OAuth Tokens:</strong> Stored securely on our server and protected using JWT (JSON Web Tokens) for authentication purposes only.</li>
-        </ul>
+      <h3>Stored on Our Backend Server (PostgreSQL)</h3>
+      <ul>
+        <li>
+          <strong>GitHub Account Profile &amp; Repository Selection:</strong> Your GitHub user ID,
+          GitHub username, avatar URL, selected target repository (<code>selected_repo</code>), and
+          a Fernet-encrypted GitHub OAuth access token (scoped to <code>repo</code> and
+          <code>read:user</code>).
+        </li>
+        <li>
+          <strong>Session Refresh Token Records:</strong> Refresh JWT identifiers (<code>jti</code>),
+          expiration timestamps, and revocation state (<code>revoked</code>) to support secure token
+          rotation and sign-out revocation.
+        </li>
+        <li>
+          <strong>Submission Sync Metadata:</strong> Non-code sync records (submission ID, problem
+          number and title, programming language, runtime, memory, runtime percentile, target
+          repository path, sync status, and timestamps) used to prevent duplicate GitHub uploads
+          and display your Submissions history tab.
+        </li>
+      </ul>
 
-        <h2>3. How We Use Your Data</h2>
-        <p>
-            The GitHub OAuth token is used solely for authentication and syncing solved problems to your chosen GitHub repository.
-            Session and CSRF cookies from LeetCode are required to fetch problem data and are processed through our server for display only.
-            This data is never saved, logged, or shared.
-        </p>
+      <h3>Stored Locally in Your Browser</h3>
+      <ul>
+        <li>
+          <strong><code>chrome.storage.local</code>:</strong> Signed access and refresh JWTs, your
+          selected repository path, and a display-only summary of your most recent sync status
+          (without cookies or source code).
+        </li>
+        <li>
+          <strong><code>chrome.storage.session</code>:</strong> Short-lived list of confirmed
+          submission IDs for in-session duplicate prevention.
+        </li>
+      </ul>
 
-        <h2>4. Data Security</h2>
-        <ul>
-            <li><strong>OAuth Tokens:</strong> Stored securely using encrypted methods.</li>
-            <li><strong>Session/CSRF Cookies:</strong> Used temporarily and discarded after use. We do not log or store them.</li>
-            <li><strong>No Personally Identifiable Information:</strong> We do not collect or store personal user details.</li>
-        </ul>
+      <h2>3. How We Use and Share Data</h2>
+      <p>
+        Your data is used strictly to provide LeetRevise functionality: authenticating via GitHub
+        OAuth, displaying your LeetCode stats and sync history in the popup, and committing accepted
+        solutions to your chosen GitHub repository. LeetRevise communicates only with GitHub
+        (<code>github.com</code>, <code>api.github.com</code>) and LeetCode
+        (<code>leetcode.com</code>) to perform user-initiated actions and never sells, rents, or
+        shares your data with advertisers or unrelated third parties.
+      </p>
 
-        <h2>5. Permissions</h2>
-        <p>Our extension requires the following permissions to function properly:</p>
-        <ul>
-            <li><strong>Identity:</strong> To authenticate users via GitHub OAuth.</li>
-            <li><strong>Cookies:</strong> To collect session and CSRF tokens from LeetCode for functionality.</li>
-            <li><strong>Host Permissions:</strong> To interact with the LeetCode platform.</li>
-        </ul>
+      <h2>4. Data Security &amp; Retention</h2>
+      <ul>
+        <li>
+          <strong>Encrypted Credentials:</strong> GitHub OAuth access tokens are encrypted at rest
+          with Fernet symmetric encryption before database storage.
+        </li>
+        <li>
+          <strong>HTTPS &amp; Log Sanitization:</strong> Production traffic is served over HTTPS,
+          and structured application logs intentionally exclude session cookies, OAuth tokens, JWTs,
+          and submission source code.
+        </li>
+        <li>
+          <strong>Token Rotation:</strong> Refresh tokens are rotated on use and marked revoked once
+          consumed or signed out.
+        </li>
+      </ul>
 
-        <h2>6. Changes to This Policy</h2>
-        <p>We may update this Privacy Policy as necessary. Any changes will be reflected on this page with a revised date.</p>
+      <h2>5. Extension Permissions</h2>
+      <p>LeetRevise declares the following Manifest V3 permissions in <code>manifest.json</code>:</p>
+      <ul>
+        <li>
+          <strong><code>identity</code>:</strong> Authenticates users interactively with GitHub
+          OAuth via <code>chrome.identity.launchWebAuthFlow</code>.
+        </li>
+        <li>
+          <strong><code>storage</code>:</strong> Saves signed session tokens, chosen repository,
+          latest sync summary, and in-session submission deduplication state locally in the browser.
+        </li>
+        <li>
+          <strong><code>cookies</code>:</strong> Reads <code>LEETCODE_SESSION</code> and
+          <code>csrftoken</code> on <code>leetcode.com</code> so the popup can load solved counts
+          and profile rank cleanly.
+        </li>
+        <li>
+          <strong><code>scripting</code>:</strong> Re-attaches submission listeners cleanly to open
+          <code>https://leetcode.com/*</code> tabs when the extension is installed or restarted.
+        </li>
+        <li>
+          <strong>Host Permissions (<code>https://leetcode.com/*</code>):</strong> Observes completed
+          submission check responses and queries LeetCode's same-origin
+          <code>submissionDetails</code> endpoint only for Accepted submissions.
+        </li>
+      </ul>
 
-        <h2>7. Contact Us</h2>
-        <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:asifcodesaver@gmail.com">asifcodesaver@gmail.com</a></p>
-    </div>
-</body>
+      <h2>6. Sign Out &amp; Your Controls</h2>
+      <p>
+        Clicking <strong>Sign out</strong> inside the LeetRevise popup sends a request to revoke
+        your active refresh token on the backend and removes your access/refresh JWTs, saved
+        repository preference, and sync cache from Chrome local and session storage. You can also
+        revoke LeetRevise's OAuth app access anytime in your GitHub Account Settings, or contact us
+        to delete your stored account and sync metadata rows from PostgreSQL.
+      </p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy as LeetRevise evolves. Any updates will appear on this
+        page with a revised <strong>Last updated</strong> date.
+      </p>
+
+      <h2>8. Contact Us</h2>
+      <p>
+        If you have questions about this Privacy Policy or wish to request deletion of your server
+        data, contact us at <a href="mailto:asifcodesaver@gmail.com">asifcodesaver@gmail.com</a>.
+      </p>
+    </main>
+  </body>
 </html>
